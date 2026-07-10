@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-chronopath",
+	"name": "ChronoPath (Timeline Map)",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "A timeline view compatible with the official Maps plugin data. Connects locations chronologically.",
+	"author": "Neilos",
+	"isDesktopOnly": false
+}

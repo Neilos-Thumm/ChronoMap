@@ -1,0 +1,29 @@
+/* Ensure the container takes up space */
+.chronopath-map {
+    height: 100% !important;
+    width: 100% !important;
+    position: relative;
+    z-index: 1;
+    background-color: var(--background-secondary);
+}
+
+/* --- THE FIX: RESET IMAGE STYLES FOR LEAFLET --- */
+/* Obsidian forces 'max-width: 100%' on all images, which breaks map tiles.
+   We must override this for Leaflet layers. */
+.chronopath-map .leaflet-pane img,
+.chronopath-map .leaflet-tile,
+.chronopath-map .leaflet-marker-icon,
+.chronopath-map .leaflet-marker-shadow,
+.chronopath-map .leaflet-tile-container img {
+    max-width: none !important;
+    max-height: none !important;
+    width: auto;
+    padding: 0;
+    margin: 0;
+    visibility: inherit;
+}
+
+/* Fix z-index stacking issues */
+.leaflet-top, .leaflet-bottom {
+    z-index: 1000 !important;
+}
